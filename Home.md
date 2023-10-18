@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#Heading-2)
+
 # Heading 1 
 Appi software documentation 
 
@@ -11,8 +15,13 @@ Appi software documentation
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![Alt Text](Image URL)
+![Alt Text](https://raw.githubusercontent.com/NestyO/draft-tech-writing/main/GitHub%20.avif)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=d6Cs11AZqV4">
+         <img src="https://img.youtube.com/vi/d6Cs11AZqV4/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 ## Heading 2
 
